@@ -1,9 +1,7 @@
 from colorama import Fore, Style, init
 
-# Inicializa o Colorama
 init(autoreset=True)
 
-# Lista com os níveis do reservatório
 niveis = [
     "Nível 1 - Muito baixo (crítico)",
     "Nível 2 - Baixo",
@@ -12,7 +10,6 @@ niveis = [
     "Nível 5 - Muito alto (alerta)"
 ]
 
-# Função para definir a cor de acordo com o nível
 def definir_cor(nivel):
     if nivel == 1:
         return Fore.RED
@@ -27,7 +24,6 @@ def definir_cor(nivel):
     else:
         return Fore.WHITE
 
-# Simulação dos níveis do reservatório
 for i in range(len(niveis)):
     cor = definir_cor(i + 1)
     print(cor + niveis[i])
